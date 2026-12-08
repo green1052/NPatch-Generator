@@ -2,7 +2,7 @@
     "name": "npatch-generator",
     "version": "1.0.0",
     "type": "module",
-    "packageManager": "pnpm@12.26.0",
+    "packageManager": "pnpm@12.28.0",
     "scripts": {
         "start": "tsx src/index.ts",
         "build": "tsc"
